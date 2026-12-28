@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | KOE - The Kafe</title>
+<meta name="description" content="Photos of KOE - The Kafe's room, drinks and food.">
+<meta property="og:title" content="Gallery | KOE - The Kafe">
+<meta property="og:description" content="Photos of KOE - The Kafe's room, drinks and food.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/storefront.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="pl">KOE</div><small>THE KAFE</small></div>
+<div class="curtain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a href="index.html" class="logo">KOE<span>the kafe</span></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Our Story</a><a href="gallery.html" class='on'>Gallery</a><a href="reviews.html">Reviews</a><a href="visit.html">Visit</a><a href="reserve.html" class="m-only">Reserve</a></nav>
+  <div class="nav-right">
+    <button class="theme" id="theme" aria-label="Toggle light and dark theme">&#9680;</button>
+    <a href="reserve.html" class="btn btn-accent" data-magnetic>Order / Reserve</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="head sec" style="padding-bottom:2rem">
+  <div class="wrap"><h1 class="split">Gallery</h1><p class="rv" style="margin-top:1rem">The room, the drinks and the plates. Click any photo to enlarge.</p></div>
+</section>
+<section class="sec" style="padding-top:1rem">
+  <div class="wrap masonry stagger"><a href="assets/img/interior.webp" data-full="assets/img/interior.webp" class="clip"><img loading="lazy" src="assets/img/interior.webp" alt="KOE interior"></a><a href="assets/img/wall.webp" data-full="assets/img/wall.webp" class="clip"><img loading="lazy" src="assets/img/wall.webp" alt="KOE wall"></a><a href="assets/img/counter.webp" data-full="assets/img/counter.webp" class="clip"><img loading="lazy" src="assets/img/counter.webp" alt="KOE counter"></a><a href="assets/img/pair.webp" data-full="assets/img/pair.webp" class="clip"><img loading="lazy" src="assets/img/pair.webp" alt="KOE pair"></a><a href="assets/img/pizza.webp" data-full="assets/img/pizza.webp" class="clip"><img loading="lazy" src="assets/img/pizza.webp" alt="KOE pizza"></a><a href="assets/img/latte2.webp" data-full="assets/img/latte2.webp" class="clip"><img loading="lazy" src="assets/img/latte2.webp" alt="KOE latte2"></a><a href="assets/img/iced-coffee.webp" data-full="assets/img/iced-coffee.webp" class="clip"><img loading="lazy" src="assets/img/iced-coffee.webp" alt="KOE iced coffee"></a><a href="assets/img/table.webp" data-full="assets/img/table.webp" class="clip"><img loading="lazy" src="assets/img/table.webp" alt="KOE table"></a><a href="assets/img/burger.webp" data-full="assets/img/burger.webp" class="clip"><img loading="lazy" src="assets/img/burger.webp" alt="KOE burger"></a><a href="assets/img/butterfly.webp" data-full="assets/img/butterfly.webp" class="clip"><img loading="lazy" src="assets/img/butterfly.webp" alt="KOE butterfly"></a><a href="assets/img/rice-bowl.webp" data-full="assets/img/rice-bowl.webp" class="clip"><img loading="lazy" src="assets/img/rice-bowl.webp" alt="KOE rice bowl"></a><a href="assets/img/roof.webp" data-full="assets/img/roof.webp" class="clip"><img loading="lazy" src="assets/img/roof.webp" alt="KOE roof"></a><a href="assets/img/pasta.webp" data-full="assets/img/pasta.webp" class="clip"><img loading="lazy" src="assets/img/pasta.webp" alt="KOE pasta"></a><a href="assets/img/iced-tulip.webp" data-full="assets/img/iced-tulip.webp" class="clip"><img loading="lazy" src="assets/img/iced-tulip.webp" alt="KOE iced tulip"></a><a href="assets/img/iced-latte.webp" data-full="assets/img/iced-latte.webp" class="clip"><img loading="lazy" src="assets/img/iced-latte.webp" alt="KOE iced latte"></a><a href="assets/img/orange-drink.webp" data-full="assets/img/orange-drink.webp" class="clip"><img loading="lazy" src="assets/img/orange-drink.webp" alt="KOE orange drink"></a><a href="assets/img/bruschetta2.webp" data-full="assets/img/bruschetta2.webp" class="clip"><img loading="lazy" src="assets/img/bruschetta2.webp" alt="KOE bruschetta2"></a><a href="assets/img/martini.webp" data-full="assets/img/martini.webp" class="clip"><img loading="lazy" src="assets/img/martini.webp" alt="KOE martini"></a><a href="assets/img/cocktails.webp" data-full="assets/img/cocktails.webp" class="clip"><img loading="lazy" src="assets/img/cocktails.webp" alt="KOE cocktails"></a><a href="assets/img/matcha-iced.webp" data-full="assets/img/matcha-iced.webp" class="clip"><img loading="lazy" src="assets/img/matcha-iced.webp" alt="KOE matcha iced"></a><a href="assets/img/terrace.webp" data-full="assets/img/terrace.webp" class="clip"><img loading="lazy" src="assets/img/terrace.webp" alt="KOE terrace"></a><a href="assets/img/storefront.webp" data-full="assets/img/storefront.webp" class="clip"><img loading="lazy" src="assets/img/storefront.webp" alt="KOE storefront"></a><a href="assets/img/latte.webp" data-full="assets/img/latte.webp" class="clip"><img loading="lazy" src="assets/img/latte.webp" alt="KOE latte"></a><a href="assets/img/meatballs.webp" data-full="assets/img/meatballs.webp" class="clip"><img loading="lazy" src="assets/img/meatballs.webp" alt="KOE meatballs"></a><a href="assets/img/bruschetta.webp" data-full="assets/img/bruschetta.webp" class="clip"><img loading="lazy" src="assets/img/bruschetta.webp" alt="KOE bruschetta"></a><a href="assets/img/fries.webp" data-full="assets/img/fries.webp" class="clip"><img loading="lazy" src="assets/img/fries.webp" alt="KOE fries"></a><a href="assets/img/hummus.webp" data-full="assets/img/hummus.webp" class="clip"><img loading="lazy" src="assets/img/hummus.webp" alt="KOE hummus"></a><a href="assets/img/toast.webp" data-full="assets/img/toast.webp" class="clip"><img loading="lazy" src="assets/img/toast.webp" alt="KOE toast"></a><a href="assets/img/cocktail.webp" data-full="assets/img/cocktail.webp" class="clip"><img loading="lazy" src="assets/img/cocktail.webp" alt="KOE cocktail"></a><a href="assets/img/spread.webp" data-full="assets/img/spread.webp" class="clip"><img loading="lazy" src="assets/img/spread.webp" alt="KOE spread"></a><a href="assets/img/matcha.webp" data-full="assets/img/matcha.webp" class="clip"><img loading="lazy" src="assets/img/matcha.webp" alt="KOE matcha"></a></div>
+</section>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image preview"><img src="" alt=""></div>
+
+</main>
+<footer class="foot">
+  <div class="foot-grid wrap">
+    <div><p class="logo" style="color:var(--ink)">KOE - The Kafe</p><p>Coffee, cocktails and a kitchen built for slow afternoons.</p></div>
+    <ul><li><a href="menu.html">Menu</a></li><li><a href="reserve.html">Reserve</a></li><li><a href="visit.html">Visit</a></li><li><a href="reviews.html">Reviews</a></li></ul>
+    <div>
+      <p>Get offers in your inbox</p>
+      <form onsubmit="event.preventDefault();this.innerHTML='<p>Thanks, you are on the list.</p>'">
+        <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button class="btn btn-accent" type="submit">Join</button>
+      </form>
+      <!-- Replace # with real social links -->
+      <ul style="margin-top:1.2rem;grid-auto-flow:column;justify-content:start;gap:1.2rem"><li><a href="#">Instagram</a></li><li><a href="#">WhatsApp</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; 2027 KOE - The Kafe. <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Story | KOE - The Kafe</title>
+<meta name="description" content="The story behind KOE - The Kafe.">
+<meta property="og:title" content="Our Story | KOE - The Kafe">
+<meta property="og:description" content="The story behind KOE - The Kafe.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/storefront.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="pl">KOE</div><small>THE KAFE</small></div>
+<div class="curtain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a href="index.html" class="logo">KOE<span>the kafe</span></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html" class='on'>Our Story</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="visit.html">Visit</a><a href="reserve.html" class="m-only">Reserve</a></nav>
+  <div class="nav-right">
+    <button class="theme" id="theme" aria-label="Toggle light and dark theme">&#9680;</button>
+    <a href="reserve.html" class="btn btn-accent" data-magnetic>Order / Reserve</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="head sec" style="padding-bottom:2rem">
+  <div class="wrap split-2">
+    <div>
+      <h1 class="split">Our story</h1>
+      <p class="rv" style="margin-top:1.5rem">KOE started with a simple idea: good coffee should feel like a pause, not a rush. We built a space for slow mornings, long lunches and easy evenings.</p>
+      <p class="rv" style="margin-top:1rem">Replace this paragraph with your real founding story.</p>
+    </div>
+    <div class="media clip"><img data-parallax src="assets/img/wall.webp" alt="KOE logo wall with a gold feature panel"></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap split-2">
+    <div class="media clip"><img data-parallax src="assets/img/counter.webp" alt="Marble counter with the coffee bar and cake display"></div>
+    <div>
+      <h2 class="split-s">Built around the bar.</h2>
+      <p class="rv">Every drink starts at the counter, where our baristas work in full view of the room.</p>
+      <div class="stats">
+        <div><b data-count="12">0</b><span>Signature drinks</span></div>
+        <div><b data-count="30">0</b><span>Dishes on the menu</span></div>
+        <div><b data-count="2024">0</b><span>Year we opened (placeholder)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap split-2">
+    <div>
+      <h2 class="split-s">Coffee with a little theatre.</h2>
+      <p class="rv">From layered iced lattes to a shaken espresso martini, our drinks are made to be looked at before they are tasted.</p>
+    </div>
+    <div class="media clip"><img data-parallax src="assets/img/pair.webp" alt="Matcha layered drink beside an iced coffee on wooden coasters"></div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="foot-grid wrap">
+    <div><p class="logo" style="color:var(--ink)">KOE - The Kafe</p><p>Coffee, cocktails and a kitchen built for slow afternoons.</p></div>
+    <ul><li><a href="menu.html">Menu</a></li><li><a href="reserve.html">Reserve</a></li><li><a href="visit.html">Visit</a></li><li><a href="reviews.html">Reviews</a></li></ul>
+    <div>
+      <p>Get offers in your inbox</p>
+      <form onsubmit="event.preventDefault();this.innerHTML='<p>Thanks, you are on the list.</p>'">
+        <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button class="btn btn-accent" type="submit">Join</button>
+      </form>
+      <!-- Replace # with real social links -->
+      <ul style="margin-top:1.2rem;grid-auto-flow:column;justify-content:start;gap:1.2rem"><li><a href="#">Instagram</a></li><li><a href="#">WhatsApp</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; 2027 KOE - The Kafe. <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

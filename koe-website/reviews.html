@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviews | KOE - The Kafe</title>
+<meta name="description" content="Guest reviews and a form to leave your own at KOE - The Kafe.">
+<meta property="og:title" content="Reviews | KOE - The Kafe">
+<meta property="og:description" content="Guest reviews and a form to leave your own at KOE - The Kafe.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/storefront.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="pl">KOE</div><small>THE KAFE</small></div>
+<div class="curtain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a href="index.html" class="logo">KOE<span>the kafe</span></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Our Story</a><a href="gallery.html">Gallery</a><a href="reviews.html" class='on'>Reviews</a><a href="visit.html">Visit</a><a href="reserve.html" class="m-only">Reserve</a></nav>
+  <div class="nav-right">
+    <button class="theme" id="theme" aria-label="Toggle light and dark theme">&#9680;</button>
+    <a href="reserve.html" class="btn btn-accent" data-magnetic>Order / Reserve</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="head sec" style="padding-bottom:2rem">
+  <div class="wrap">
+    <h1 class="split">Reviews</h1>
+    <p class="rv" style="margin-top:1rem">What guests say after a visit. <!-- Placeholder reviews: replace with real ones --></p>
+  </div>
+</section>
+<section class="sec" style="padding-top:1rem">
+  <div class="wrap grid stagger">
+    <article class="card review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Great terrace, friendly staff and the cold brew is excellent. We stayed for hours.</p><small>Guest name, placeholder</small></article>
+    <article class="card review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>The berry matcha is a must try. The toast is generous and well seasoned.</p><small>Guest name, placeholder</small></article>
+    <article class="card review"><span class="stars" aria-label="4 out of 5">&#9733;&#9733;&#9733;&#9733;</span><p>Lovely spot for a catch up. Service was quick even on a busy evening.</p><small>Guest name, placeholder</small></article>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div class="rv"><h2>Leave a review</h2><p>Tell us about your visit. We read every message.</p></div>
+    <form id="revForm" class="rv" novalidate>
+      <div class="form-fields" style="display:grid;gap:1rem">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Rating
+          <select name="rating" required><option value="5">5 - Loved it</option><option value="4">4 - Really good</option><option value="3">3 - Okay</option><option value="2">2 - Needs work</option><option value="1">1 - Not for me</option></select>
+        </label>
+        <label>Your review<textarea name="review" required></textarea></label>
+        <button class="btn btn-accent" type="submit" style="justify-self:start">Submit review</button>
+      </div>
+      <div class="form-ok"><h3>Thank you</h3><p>Your review has been received.</p></div>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="foot-grid wrap">
+    <div><p class="logo" style="color:var(--ink)">KOE - The Kafe</p><p>Coffee, cocktails and a kitchen built for slow afternoons.</p></div>
+    <ul><li><a href="menu.html">Menu</a></li><li><a href="reserve.html">Reserve</a></li><li><a href="visit.html">Visit</a></li><li><a href="reviews.html">Reviews</a></li></ul>
+    <div>
+      <p>Get offers in your inbox</p>
+      <form onsubmit="event.preventDefault();this.innerHTML='<p>Thanks, you are on the list.</p>'">
+        <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button class="btn btn-accent" type="submit">Join</button>
+      </form>
+      <!-- Replace # with real social links -->
+      <ul style="margin-top:1.2rem;grid-auto-flow:column;justify-content:start;gap:1.2rem"><li><a href="#">Instagram</a></li><li><a href="#">WhatsApp</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; 2027 KOE - The Kafe. <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

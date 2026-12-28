@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | KOE - The Kafe</title>
+<meta name="description" content="Coffee, tea, cold drinks and bites from KOE - The Kafe.">
+<meta property="og:title" content="Menu | KOE - The Kafe">
+<meta property="og:description" content="Coffee, tea, cold drinks and bites from KOE - The Kafe.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/storefront.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="pl">KOE</div><small>THE KAFE</small></div>
+<div class="curtain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a href="index.html" class="logo">KOE<span>the kafe</span></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html" class='on'>Menu</a><a href="story.html">Our Story</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="visit.html">Visit</a><a href="reserve.html" class="m-only">Reserve</a></nav>
+  <div class="nav-right">
+    <button class="theme" id="theme" aria-label="Toggle light and dark theme">&#9680;</button>
+    <a href="reserve.html" class="btn btn-accent" data-magnetic>Order / Reserve</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="head sec" style="padding-bottom:0">
+  <div class="wrap">
+    <h1 class="split">The menu</h1>
+    <p class="rv" style="margin-top:1rem">Drinks and bites, made to order. Prices are placeholders: confirm before launch.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:2.5rem">
+  <div class="wrap">
+    <div class="tabs" role="group" aria-label="Menu categories">
+      <button class="tab on" data-filter="all" aria-pressed="true">All</button>
+      <button class="tab" data-filter="coffee" aria-pressed="false">Coffee</button>
+      <button class="tab" data-filter="tea" aria-pressed="false">Tea</button>
+      <button class="tab" data-filter="cold" aria-pressed="false">Cold</button>
+      <button class="tab" data-filter="bakery" aria-pressed="false">Bakery &amp; Bites</button>
+    </div>
+    <div class="grid stagger"><article class="card" data-cat="coffee"><div class="img"><img loading="lazy" src="assets/img/latte2.webp" alt="Cafe Latte"></div><div class="body"><h3>Cafe Latte</h3><p>Silky milk, espresso and latte art.</p><span class="price">&#8377;250</span></div></article><article class="card" data-cat="coffee"><div class="img"><img loading="lazy" src="assets/img/iced-coffee.webp" alt="Iced Coffee"></div><div class="body"><h3>Iced Coffee</h3><p>Chilled espresso over ice with milk.</p><span class="price">&#8377;230</span></div></article><article class="card" data-cat="coffee"><div class="img"><img loading="lazy" src="assets/img/iced-tulip.webp" alt="Iced Americano"></div><div class="body"><h3>Iced Americano</h3><p>Clean, bright and refreshing.</p><span class="price">&#8377;220</span></div></article><article class="card" data-cat="tea"><div class="img"><img loading="lazy" src="assets/img/matcha.webp" alt="Berry Matcha"></div><div class="body"><h3>Berry Matcha</h3><p>Matcha over berry milk.</p><span class="price">&#8377;250</span></div></article><article class="card" data-cat="tea"><div class="img"><img loading="lazy" src="assets/img/matcha-iced.webp" alt="Matcha Iced Latte"></div><div class="body"><h3>Matcha Iced Latte</h3><p>Ceremonial matcha with a cool milk base.</p><span class="price">&#8377;260</span></div></article><article class="card" data-cat="tea"><div class="img"><img loading="lazy" src="assets/img/butterfly.webp" alt="Butterfly Pea Latte"></div><div class="body"><h3>Butterfly Pea Latte</h3><p>Blue-purple, floral and lightly sweet.</p><span class="price">&#8377;260</span></div></article><article class="card" data-cat="cold"><div class="img"><img loading="lazy" src="assets/img/iced-latte.webp" alt="Iced Latte"></div><div class="body"><h3>Iced Latte</h3><p>Layered milk and espresso over ice.</p><span class="price">&#8377;240</span></div></article><article class="card" data-cat="cold"><div class="img"><img loading="lazy" src="assets/img/orange-drink.webp" alt="Orange Cold Brew"></div><div class="body"><h3>Orange Cold Brew</h3><p>Cold brew with orange and a citrus finish.</p><span class="price">&#8377;270</span></div></article><article class="card" data-cat="cold"><div class="img"><img loading="lazy" src="assets/img/martini.webp" alt="Espresso Martini"></div><div class="body"><h3>Espresso Martini</h3><p>Shaken espresso, smooth and bold.</p><span class="price">&#8377;320</span></div></article><article class="card" data-cat="cold"><div class="img"><img loading="lazy" src="assets/img/cocktails.webp" alt="Mocktail Duo"></div><div class="body"><h3>Mocktail Duo</h3><p>Two bright, citrusy, shareable drinks.</p><span class="price">&#8377;280</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/pizza.webp" alt="Wood-fired Pizza"></div><div class="body"><h3>Wood-fired Pizza</h3><p>Stretchy crust, melted cheese, jalapeños.</p><span class="price">&#8377;420</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/burger.webp" alt="Signature Burger"></div><div class="body"><h3>Signature Burger</h3><p>Crisp patty, cheddar and fresh greens.</p><span class="price">&#8377;340</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/pasta.webp" alt="Pasta Stir-fry"></div><div class="body"><h3>Pasta Stir-fry</h3><p>Noodles tossed with fresh vegetables.</p><span class="price">&#8377;360</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/rice-bowl.webp" alt="Spiced Rice Bowl"></div><div class="body"><h3>Spiced Rice Bowl</h3><p>Rice bowl with tomato, herbs and spice.</p><span class="price">&#8377;320</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/toast.webp" alt="Caprese Toast"></div><div class="body"><h3>Caprese Toast</h3><p>Warm bread, tomato, basil and parmesan.</p><span class="price">&#8377;370</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/bruschetta2.webp" alt="Bruschetta Trio"></div><div class="body"><h3>Bruschetta Trio</h3><p>Roasted vegetables on crisp bread.</p><span class="price">&#8377;360</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/hummus.webp" alt="Hummus Platter"></div><div class="body"><h3>Hummus Platter</h3><p>Hummus, pita, seeded crackers and salad.</p><span class="price">&#8377;360</span></div></article><article class="card" data-cat="bakery"><div class="img"><img loading="lazy" src="assets/img/fries.webp" alt="Loaded Fries"></div><div class="body"><h3>Loaded Fries</h3><p>Crispy fries with a herb dip.</p><span class="price">&#8377;220</span></div></article></div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="foot-grid wrap">
+    <div><p class="logo" style="color:var(--ink)">KOE - The Kafe</p><p>Coffee, cocktails and a kitchen built for slow afternoons.</p></div>
+    <ul><li><a href="menu.html">Menu</a></li><li><a href="reserve.html">Reserve</a></li><li><a href="visit.html">Visit</a></li><li><a href="reviews.html">Reviews</a></li></ul>
+    <div>
+      <p>Get offers in your inbox</p>
+      <form onsubmit="event.preventDefault();this.innerHTML='<p>Thanks, you are on the list.</p>'">
+        <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button class="btn btn-accent" type="submit">Join</button>
+      </form>
+      <!-- Replace # with real social links -->
+      <ul style="margin-top:1.2rem;grid-auto-flow:column;justify-content:start;gap:1.2rem"><li><a href="#">Instagram</a></li><li><a href="#">WhatsApp</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; 2027 KOE - The Kafe. <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>
